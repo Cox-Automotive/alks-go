@@ -1,6 +1,6 @@
 module github.com/Cox-Automotive/alks-go
 
-go 1.22
+go 1.25.0
 
 require (
 	github.com/hashicorp/go-cleanhttp v0.5.0
@@ -14,6 +14,6 @@ require (
 	github.com/kr/pretty v0.2.1 // indirect
 	github.com/kr/text v0.1.0 // indirect
 	golang.org/x/sys v0.20.0 // indirect
-	golang.org/x/text v0.15.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 	gopkg.in/sourcemap.v1 v1.0.5 // indirect
 )
